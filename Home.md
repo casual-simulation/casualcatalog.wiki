@@ -1,1 +1,1 @@
-# Welcome to the Casual Catalog wiki!
+About Casual Catalog

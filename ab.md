@@ -2,6 +2,8 @@
 
 ab is many things
 
+<img width="1032" height="395" alt="image" src="https://github.com/user-attachments/assets/1b0bc2d8-80c2-4387-aed1-dd482632e30f" />
+
 # Skills
 
 Skills are the components that ab loads to extend its capabilities.

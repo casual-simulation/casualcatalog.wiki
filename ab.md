@@ -7,6 +7,14 @@ AB manifests itself as a spinning cube that can be interacted with. It's designe
 
 This document is intended to provide some context for the pieces that make up ab as well as how you can utilize the many tools it provides and extend it.
 
+<a id="toc"></a>
+
+- [Overview](#overview)
+- [Skills](#skills)
+  - [Shell](#shell)
+    - [Commands](#commands)
+      - [Add your own commands](#add-your-own-commands)
+
 # Skills
 
 Skills are the components that ab loads to extend its capabilities.
@@ -36,16 +44,16 @@ const abCommandsManager: ABCommandsManager = that;
 const abCommandsManager: ABCommandsManager = that;
 
 abCommandsManager.addCommand('myCoolCommand', (args) => {
-	// This is your callback function that executes when your command is used.
-	// ...
-	// ...
+    // This is your callback function that executes when your command is used.
+    // ...
+    // ...
 }, {
     shortDescription: 'This is a short description for the command.',
     longDescription: `This is an OPTIONAL much longer description for the command that only shows up in the help page specific to this command.
     
     It supports line breaks which make doing some basic formatting a lot easier.
     
-	=========
+    =========
     Header 01
     =========
     
@@ -53,11 +61,11 @@ abCommandsManager.addCommand('myCoolCommand', (args) => {
 
     > Duis non gravida sem.
 
-	=========
+    =========
     Header 02
     =========
 
-	Aenean porta efficitur mattis. Curabitur iaculis porta ullamcorper. Nunc sodales lectus et dolor tincidunt, eu vulputate elit tincidunt. In id dolor non tortor commodo suscipit.
+    Aenean porta efficitur mattis. Curabitur iaculis porta ullamcorper. Nunc sodales lectus et dolor tincidunt, eu vulputate elit tincidunt. In id dolor non tortor commodo suscipit.
     `,
     usage: [
         '.myCoolCommand',
@@ -76,6 +84,7 @@ abCommandsManager.addCommand('myCoolCommand', (args) => {
 });
 ```
 
-
 > [!TIP]
 > You can check out ab's built-in commands on the `ab.shell.input` bot in the `@onABCommandsManagerCreated` tag.
+
+[↑ back to top](#toc)

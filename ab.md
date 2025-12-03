@@ -2,7 +2,9 @@
 
 ab is many things
 
-# Components
+# Skills
+
+Skills are the components that ab loads to extend its capabilities.
 
 ## Shell
 

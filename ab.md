@@ -1,6 +1,11 @@
+<img alt="ab spinning" src="images/ab_idle.gif"></img>
+
 # Overview
 
-ab is many things!
+AB is a set of tools that make building in CasualOS simple and user-friendly.
+AB manifests itself as a spinning cube that can be interacted with. It's designed to be usable across a wide spectrum of device types including desktops, phones, tablets, and AR/VR headsets. Due to ab's device-agnostic focus, using ab is intentionally designed to be very simple: clicks/taps, as well as drags and drops. Beyond the physical interactions, ab will manifest its context-sensitive options in menus using the CasualOS menuPortal.
+
+This document is intended to provide some context for the pieces that make up ab as well as how you can utilize the many tools it provides and extend it.
 
 # Skills
 

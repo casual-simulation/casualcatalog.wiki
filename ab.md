@@ -2,19 +2,42 @@
 
 <img alt="ab spinning" src="images/ab_idle.gif"></img>
 
-# Overview
+# Overview <!-- omit from toc -->
 
 AB is a set of tools that make building in CasualOS simple and user-friendly.
 AB manifests itself as a spinning cube that can be interacted with. It's designed to be usable across a wide spectrum of device types including desktops, phones, tablets, and AR/VR headsets. Due to ab's device-agnostic focus, using ab is intentionally designed to be very simple: clicks/taps, as well as drags and drops. Beyond the physical interactions, ab will manifest its context-sensitive options in menus using the CasualOS menuPortal.
 
 This document is intended to provide some context for the pieces that make up ab as well as how you can utilize the many tools it provides and extend it.
 
+# Table of Contents <!-- omit from toc -->
+
 > [!NOTE]
 > Sections marked with :construction: are still being worked on.
 
-- [Overview](#overview)
-- [:construction: abConfig](#construction-abconfig)
 - [abCore](#abcore)
+- [abConfig](#abconfig)
+  - [Tags](#tags)
+    - [`abActiveDimension`](#abactivedimension)
+    - [`abAllowChatBar`](#aballowchatbar)
+    - [`abAlwaysStartAwake`](#abalwaysstartawake)
+    - [`abBaseColor`](#abbasecolor)
+    - [`abBaseStrokeColor`](#abbasestrokecolor)
+    - [`abBlueprintColor`](#abblueprintcolor)
+    - [`abBotSnapState`](#abbotsnapstate)
+    - [`abBuilderIdentity`](#abbuilderidentity)
+    - [`abGridSnapState`](#abgridsnapstate)
+    - [`abListeningForFileUploads`](#ablisteningforfileuploads)
+    - [`abPreferredAIModel`](#abpreferredaimodel)
+    - [:construction: `abRecordKey`](#construction-abrecordkey)
+    - [:construction: `abRecordName`](#construction-abrecordname)
+    - [:construction: `allowChannels`](#construction-allowchannels)
+    - [:construction: `builderSkillArray`](#construction-builderskillarray)
+    - [:construction: `casualCatalogEnv`](#construction-casualcatalogenv)
+    - [:construction: `casualCatalogURL`](#construction-casualcatalogurl)
+    - [:construction: `initialBoot`](#construction-initialboot)
+    - [:construction: `playerSkillArray`](#construction-playerskillarray)
+    - [:construction: `subscriptionsEnabled`](#construction-subscriptionsenabled)
+    - [:construction: `toolbox_array`](#construction-toolbox_array)
 - [skills](#skills)
   - [abShell](#abshell)
     - [:construction: artifact](#construction-artifact)
@@ -37,13 +60,6 @@ This document is intended to provide some context for the pieces that make up ab
     - [:construction: arm](#construction-arm)
   - [:construction: abChannel](#construction-abchannel)
 
-# :construction: abConfig
-
-> [!WARNING]
-> This section is under construction
-
-[↑ back to top](#top)
-
 # abCore
 
 abCore acts as the core/root of ab. It's primary purpose is to initialize ab and contain the functionality for loading ab skills that extend the functionality of ab. abCore is also where the functionality of updating ab at runtime occurs.
@@ -62,6 +78,199 @@ abCore can be accessed with the helper variable `ab` which is available to any s
 > // Get the current dimension that ab is in from the remember bot.
 > const abDim = ab.links.remember.abActiveDimension;
 > ```
+
+# abConfig
+
+abConfig is the configuration aux for ab. abConfig is seperate from abCore because abConfig is designed to be unique to each CasualOS environment. abConfig contains many tags that abCore and ab skills will read to setup functionality and behavior.
+
+## Tags
+
+### `abActiveDimension`
+
+The dimension that ab was last manifested in.
+
+| value | description |
+| ----- | ----------- |
+| Any String | The name of the dimension. |
+
+### `abAllowChatBar`
+
+Wether or not the ab chat bar is allowed to be opened. The chat bar is typcially opened with the <kbd>`</kbd> key.
+
+| value | description |
+| ----- | ----------- |
+| `true` | The ab chat bar is allowed. (default) |
+| `false` | The ab chat bar is **not** allowed. |
+
+### `abAlwaysStartAwake`
+
+Wether or not ab will always wake up during boot regardless of if a pattern or ask was loaded during initial boot. This is ignored if `abSleep` is set to `true` on `configBot`.
+
+| value | description |
+| ----- | ----------- |
+| `true` | ab will always wake up during boot. |
+| `false` | ab will only wake if its during initial boot and a pattern or ask is not being loaded (default) |
+
+### `abBaseColor`
+
+The color that the manifested ab bot is.
+
+> [!NOTE]  
+> This is copied by abPersonality and customized by the user.  
+> If you want the current value use `ab.links.personality.tags.abBaseColor`.
+
+| value | description |
+| ----- | ----------- |
+| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
+
+### `abBaseStrokeColor`
+
+The color of the stroke that the manifested ab bot is.
+
+> [!NOTE]  
+> This is copied by abPersonality and customized by the user.  
+> If you want the current value use `ab.links.personality.tags.abBaseStrokeColor`.
+
+| value | description |
+| ----- | ----------- |
+| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
+
+### `abBlueprintColor`
+
+The color of the blueprint portal.
+
+> [!NOTE]  
+> This is copied by abPersonality and customized by the user.  
+> If you want the current value use `ab.links.personality.tags.abBlueprintColor`.
+
+| value | description |
+| ----- | ----------- |
+| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
+
+### `abBotSnapState`
+
+Wether or not to enable bot face snapping when dragging bots.
+
+| value | description |
+| ----- | ----------- |
+| `true` | Dragged bots can be snapped to other bot faces. (default) |
+| `false` | Dragged bots will **not** snap to other bot faces. |
+
+### `abBuilderIdentity`
+
+The name that the ab will refer to itself as.
+
+> [!NOTE]  
+> This is copied by abPersonality and customized by the user.  
+> If you want the current value use `ab.links.personality.tags.abBuilderIdentity`.
+
+| value | description |
+| ----- | ----------- |
+| Any String | The name that ab will refer to itself as. |
+
+### `abGridSnapState`
+
+Wether or not to enable grid snapping when dragging bots.
+
+| value | description |
+| ----- | ----------- |
+| `true` | Dragged bots can be snapped to grid. (default) |
+| `false` | Dragged bots will **not** snap to grid. |
+
+### `abListeningForFileUploads`
+
+Wether or not users are able to upload files that are drag and dropped into the portal. If enabled and the drag and drop file is supported, it will be uploaded to the user's studio and a bot representing the uploaded file will be created in the current grid/map portal.
+
+**Supported file types:**
+
+- .jpg
+- .jpeg
+- .webp
+- .gif
+- .png
+- .svg
+- .glb
+- .exr
+- .gltf
+- .aux \*
+- .pdf \*\*
+- .mp3
+- .mp4
+- .otf
+- .woff
+
+> \* .aux and .pdf files are not uploaded, they instead be parsed for bot data and if any is found will be created in the current inst.  
+>
+> \*\* only .pdf files created by using the pdf export functionality of [os.downloadBots](https://docs.casualos.com/actions/os/files/#os.downloadBots) are currently supported.
+
+| value | description |
+| ----- | ----------- |
+| `true` | Supported files that are drag and dropped into the portal will upload. (default) |
+| `false` | Drag and drop file upload is disabled. |
+
+### `abPreferredAIModel`
+
+The AI model name that the ab will prefer to use by default when `submitRequestGPT` is called. If one is not given CasualOS itself also has a built-in default AI model, but this is ab's own default.
+
+> [!NOTE]  
+> This is copied by abPersonality and customized by the user.  
+> If you want the current value use `ab.links.personality.tags.abPreferredAIModel`.
+
+| value | description |
+| ----- | ----------- |
+| Any String | The ai model name that ab will prefer to use by default in `submitRequestGPT`. |
+
+### :construction: `abRecordKey`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `abRecordName`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `allowChannels`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `builderSkillArray`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `casualCatalogEnv`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `casualCatalogURL`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `initialBoot`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `playerSkillArray`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `subscriptionsEnabled`
+
+> [!WARNING]
+> This section is under construction
+
+### :construction: `toolbox_array`
+
+> [!WARNING]
+> This section is under construction
+
+[↑ back to top](#top)
 
 # skills
 

@@ -39,15 +39,10 @@ This document is intended to provide some context for the pieces that make up ab
 
 # :construction: abConfig
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
+
+[↑ back to top](#top)
 
 # abCore
 
@@ -76,99 +71,50 @@ Skills are the components that ab loads to extend its capabilities.
 
 ### :construction: artifact
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: create
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: grid
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: input
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: search
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: store
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: utils
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
@@ -244,15 +190,8 @@ abCommandsManager.addCommand('myCoolCommand', (args) => {
 
 ## :construction: abInterface
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
@@ -288,84 +227,42 @@ To publish a nugget, you use a similar format to loading with the addition of `.
 
 ## :construction: abAction
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ## :construction: abPersonality
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: config
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: manifestation
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ### :construction: arm
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 
 ## :construction: abChannel
 
-<div style="
-    padding:12px;
-    border-width: 1px;
-    border-color: rgba(247, 238, 3, 0.2);
-    border-style: solid;
-    border-radius: 8px;
-    background-color: rgba(247, 238, 3, 0.1);
-    margin-bottom: 16px;
-">🚧 Under construction</div>
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)

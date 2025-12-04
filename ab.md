@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <img alt="ab spinning" src="images/ab_idle.gif"></img>
 
 # Overview
@@ -7,17 +9,45 @@ AB manifests itself as a spinning cube that can be interacted with. It's designe
 
 This document is intended to provide some context for the pieces that make up ab as well as how you can utilize the many tools it provides and extend it.
 
-<a id="toc"></a>
+> [!NOTE]
+> Sections marked with :construction: are still being worked on.
 
 - [Overview](#overview)
+- [:construction: abConfig](#construction-abconfig)
 - [abCore](#abcore)
-- [Skills](#skills)
+- [skills](#skills)
   - [abShell](#abshell)
-    - [Nuggets](#nuggets)
-      - [Loading nuggets](#loading-nuggets)
-      - [Publishing nuggets](#publishing-nuggets)
-    - [Commands](#commands)
-      - [Add your own commands](#add-your-own-commands)
+    - [:construction: artifact](#construction-artifact)
+    - [:construction: create](#construction-create)
+    - [:construction: grid](#construction-grid)
+    - [:construction: input](#construction-input)
+    - [:construction: search](#construction-search)
+    - [:construction: store](#construction-store)
+    - [:construction: utils](#construction-utils)
+    - [commands](#commands)
+      - [add your own commands](#add-your-own-commands)
+  - [:construction: abInterface](#construction-abinterface)
+    - [nuggets](#nuggets)
+      - [loading nuggets](#loading-nuggets)
+      - [publishing nuggets](#publishing-nuggets)
+  - [:construction: abAction](#construction-abaction)
+  - [:construction: abPersonality](#construction-abpersonality)
+    - [:construction: config](#construction-config)
+    - [:construction: manifestation](#construction-manifestation)
+    - [:construction: arm](#construction-arm)
+  - [:construction: abChannel](#construction-abchannel)
+
+# :construction: abConfig
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
 
 # abCore
 
@@ -38,50 +68,118 @@ abCore can be accessed with the helper variable `ab` which is available to any s
 > const abDim = ab.links.remember.abActiveDimension;
 > ```
 
-# Skills
+# skills
 
 Skills are the components that ab loads to extend its capabilities.
 
 ## abShell
 
-### Nuggets
+### :construction: artifact
 
-Nuggets allow the loading and publishing of code snippets while in the sheet, tag, or system portal. It utilizes the codeButton form to offer several options to users while scripting in a tag.
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
 
-To load a nugget, you can put the name of a nugget (no spaces) inside a set of brackets. Adding a period and v with a number to the end of the nugget name (.v#) allows the user to specify the version of the nugget that they would like to load.
+[↑ back to top](#top)
 
-#### Loading nuggets
+### :construction: create
 
-Loading a nugget:
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
 
-```typescript
-{hello} // loads the latest version of hello
-```
+[↑ back to top](#top)
 
-Loading a specific version of a nugget:
+### :construction: grid
 
-```typescript
-{hello.v1} // loads hello version 1
-```
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
 
-#### Publishing nuggets
+[↑ back to top](#top)
 
-To publish a nugget, you use a similar format to loading with the addition of `.nug` and a space before it. Then, using the cursor, highlight the segment you wish to publish. With it still highlighted, press the codeButton.
+### :construction: input
 
-```typescript
-.nug {myNugget}
-```
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
 
-[↑ back to top](#toc)
+[↑ back to top](#top)
 
-### Commands
+### :construction: search
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+### :construction: store
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+### :construction: utils
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+### commands
 
 AB Commands are built are terminal style commands that can be entered into the ab chat bar (<kbd>`</kbd> key).
 
 > [!TIP]
 > `.help` in the ab chat bar shows a full list of available commands.
 
-#### Add your own commands
+#### add your own commands
 
 AB Commands system is extensible, allowing users to add their own commands.
 
@@ -142,4 +240,132 @@ abCommandsManager.addCommand('myCoolCommand', (args) => {
 > [!TIP]
 > You can check out ab's built-in commands on the `ab.shell.input` bot in the `@onABCommandsManagerCreated` tag.
 
-[↑ back to top](#toc)
+[↑ back to top](#top)
+
+## :construction: abInterface
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+### nuggets
+
+Nuggets allow the loading and publishing of code snippets while in the sheet, tag, or system portal. It utilizes the codeButton form to offer several options to users while scripting in a tag.
+
+To load a nugget, you can put the name of a nugget (no spaces) inside a set of brackets. Adding a period and v with a number to the end of the nugget name (.v#) allows the user to specify the version of the nugget that they would like to load.
+
+#### loading nuggets
+
+Loading a nugget:
+
+```typescript
+{hello} // loads the latest version of hello
+```
+
+Loading a specific version of a nugget:
+
+```typescript
+{hello.v1} // loads hello version 1
+```
+
+#### publishing nuggets
+
+To publish a nugget, you use a similar format to loading with the addition of `.nug` and a space before it. Then, using the cursor, highlight the segment you wish to publish. With it still highlighted, press the codeButton.
+
+```typescript
+.nug {myNugget}
+```
+
+[↑ back to top](#top)
+
+## :construction: abAction
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+## :construction: abPersonality
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+### :construction: config
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+### :construction: manifestation
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+### :construction: arm
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)
+
+## :construction: abChannel
+
+<div style="
+    padding:12px;
+    border-width: 1px;
+    border-color: rgba(247, 238, 3, 0.2);
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgba(247, 238, 3, 0.1);
+    margin-bottom: 16px;
+">🚧 Under construction</div>
+
+[↑ back to top](#top)

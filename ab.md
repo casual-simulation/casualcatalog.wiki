@@ -44,11 +44,11 @@ This document is intended to provide some context for the pieces that make up ab
     - [:construction: create](#construction-create)
     - [:construction: grid](#construction-grid)
     - [:construction: input](#construction-input)
+      - [commands](#commands)
+        - [add your own commands](#add-your-own-commands)
     - [:construction: search](#construction-search)
     - [:construction: store](#construction-store)
     - [:construction: utils](#construction-utils)
-    - [commands](#commands)
-      - [add your own commands](#add-your-own-commands)
   - [:construction: abInterface](#construction-abinterface)
     - [nuggets](#nuggets)
       - [loading nuggets](#loading-nuggets)
@@ -304,37 +304,14 @@ Skills are the components that ab loads to extend its capabilities.
 > [!WARNING]
 > This section is under construction
 
-[↑ back to top](#top)
-
-### :construction: search
-
-> [!WARNING]
-> This section is under construction
-
-[↑ back to top](#top)
-
-### :construction: store
-
-> [!WARNING]
-> This section is under construction
-
-[↑ back to top](#top)
-
-### :construction: utils
-
-> [!WARNING]
-> This section is under construction
-
-[↑ back to top](#top)
-
-### commands
+#### commands
 
 AB Commands are built are terminal style commands that can be entered into the ab chat bar (<kbd>`</kbd> key).
 
 > [!TIP]
 > `.help` in the ab chat bar shows a full list of available commands.
 
-#### add your own commands
+##### add your own commands
 
 AB Commands system is extensible, allowing users to add their own commands.
 
@@ -394,6 +371,27 @@ abCommandsManager.addCommand('myCoolCommand', (args) => {
 
 > [!TIP]
 > You can check out ab's built-in commands on the `ab.shell.input` bot in the `@onABCommandsManagerCreated` tag.
+
+[↑ back to top](#top)
+
+### :construction: search
+
+> [!WARNING]
+> This section is under construction
+
+[↑ back to top](#top)
+
+### :construction: store
+
+> [!WARNING]
+> This section is under construction
+
+[↑ back to top](#top)
+
+### :construction: utils
+
+> [!WARNING]
+> This section is under construction
 
 [↑ back to top](#top)
 

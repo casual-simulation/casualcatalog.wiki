@@ -10,21 +10,76 @@ This document is intended to provide some context for the pieces that make up ab
 <a id="toc"></a>
 
 - [Overview](#overview)
+- [abCore](#abcore)
 - [Skills](#skills)
-  - [Shell](#shell)
+  - [abShell](#abshell)
+    - [Nuggets](#nuggets)
+      - [Loading nuggets](#loading-nuggets)
+      - [Publishing nuggets](#publishing-nuggets)
     - [Commands](#commands)
       - [Add your own commands](#add-your-own-commands)
+
+# abCore
+
+abCore acts as the core/root of ab. It's primary purpose is to initialize ab and contain the functionality for loading ab skills that extend the functionality of ab. abCore is also where the functionality of updating ab at runtime occurs.
+
+abCore can be accessed with the helper variable `ab` which is available to any scripts in CasualOS once the shouts `@onABInitialized`, `@onABAdded`, or the whisper `@onEggHatch` has occured.
+
+> [!TIP]
+> `ab` is a direct reference to the abCore `learn` bot and is considered the top-level ab bot. You can reach most of the ab skills from here as well using the link tags store on the learn bot.
+>
+> ```javascript
+> // Use abCore's search bot link to call onLookupABEggs on search.
+> ab.links.search.onLookupABEggs({...})
+> ```
+>
+> ```javascript
+> // Get the current dimension that ab is in from the remember bot.
+> const abDim = ab.links.remember.abActiveDimension;
+> ```
 
 # Skills
 
 Skills are the components that ab loads to extend its capabilities.
 
-## Shell
+## abShell
+
+### Nuggets
+
+Nuggets allow the loading and publishing of code snippets while in the sheet, tag, or system portal. It utilizes the codeButton form to offer several options to users while scripting in a tag.
+
+To load a nugget, you can put the name of a nugget (no spaces) inside a set of brackets. Adding a period and v with a number to the end of the nugget name (.v#) allows the user to specify the version of the nugget that they would like to load.
+
+#### Loading nuggets
+
+Loading a nugget:
+
+```typescript
+{hello} // loads the latest version of hello
+```
+
+Loading a specific version of a nugget:
+
+```typescript
+{hello.v1} // loads hello version 1
+```
+
+#### Publishing nuggets
+
+To publish a nugget, you use a similar format to loading with the addition of `.nug` and a space before it. Then, using the cursor, highlight the segment you wish to publish. With it still highlighted, press the codeButton.
+
+```typescript
+.nug {myNugget}
+```
+
+[↑ back to top](#toc)
 
 ### Commands
 
+AB Commands are built are terminal style commands that can be entered into the ab chat bar (<kbd>`</kbd> key).
+
 > [!TIP]
-> `.help` in the chat bar shows available commands.
+> `.help` in the ab chat bar shows a full list of available commands.
 
 #### Add your own commands
 

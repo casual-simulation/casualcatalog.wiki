@@ -433,6 +433,8 @@ AB Commands are built are terminal style commands that can be entered into the a
 > [!TIP]
 > `.help` in the ab chat bar shows a full list of available commands.
 
+<img alt="ab spinning" src="images/ab_chat_bar_help.gif"></img>
+
 ##### add your own commands
 
 AB Commands system is extensible, allowing users to add their own commands.

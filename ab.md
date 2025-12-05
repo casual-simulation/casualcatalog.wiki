@@ -93,6 +93,8 @@ The dimension that ab was last manifested in.
 | ----- | ----------- |
 | Any String | The name of the dimension. |
 
+[↑ back to top](#top)
+
 ### `abAllowChatBar`
 
 Wether or not the ab chat bar is allowed to be opened. The chat bar is typcially opened with the <kbd>`</kbd> key.
@@ -102,6 +104,8 @@ Wether or not the ab chat bar is allowed to be opened. The chat bar is typcially
 | `true` | The ab chat bar is allowed. (default) |
 | `false` | The ab chat bar is **not** allowed. |
 
+[↑ back to top](#top)
+
 ### `abAlwaysStartAwake`
 
 Wether or not ab will always wake up during boot regardless of if a pattern or ask was loaded during initial boot. This is ignored if `abSleep` is set to `true` on `configBot`.
@@ -110,6 +114,8 @@ Wether or not ab will always wake up during boot regardless of if a pattern or a
 | ----- | ----------- |
 | `true` | ab will always wake up during boot. |
 | `false` | ab will only wake if its during initial boot and a pattern or ask is not being loaded (default) |
+
+[↑ back to top](#top)
 
 ### `abBaseColor`
 
@@ -123,6 +129,8 @@ The color that the manifested ab bot is.
 | ----- | ----------- |
 | Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
 
+[↑ back to top](#top)
+
 ### `abBaseStrokeColor`
 
 The color of the stroke that the manifested ab bot is.
@@ -134,6 +142,8 @@ The color of the stroke that the manifested ab bot is.
 | value | description |
 | ----- | ----------- |
 | Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
+
+[↑ back to top](#top)
 
 ### `abBlueprintColor`
 
@@ -147,6 +157,8 @@ The color of the blueprint portal.
 | ----- | ----------- |
 | Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
 
+[↑ back to top](#top)
+
 ### `abBotSnapState`
 
 Wether or not to enable bot face snapping when dragging bots.
@@ -155,6 +167,8 @@ Wether or not to enable bot face snapping when dragging bots.
 | ----- | ----------- |
 | `true` | Dragged bots can be snapped to other bot faces. (default) |
 | `false` | Dragged bots will **not** snap to other bot faces. |
+
+[↑ back to top](#top)
 
 ### `abBuilderIdentity`
 
@@ -168,6 +182,8 @@ The name that the ab will refer to itself as.
 | ----- | ----------- |
 | Any String | The name that ab will refer to itself as. |
 
+[↑ back to top](#top)
+
 ### `abGridSnapState`
 
 Wether or not to enable grid snapping when dragging bots.
@@ -176,6 +192,8 @@ Wether or not to enable grid snapping when dragging bots.
 | ----- | ----------- |
 | `true` | Dragged bots can be snapped to grid. (default) |
 | `false` | Dragged bots will **not** snap to grid. |
+
+[↑ back to top](#top)
 
 ### `abListeningForFileUploads`
 
@@ -208,6 +226,8 @@ Wether or not users are able to upload files that are drag and dropped into the 
 | `true` | Supported files that are drag and dropped into the portal will upload. (default) |
 | `false` | Drag and drop file upload is disabled. |
 
+[↑ back to top](#top)
+
 ### `abPreferredAIModel`
 
 The AI model name that the ab will prefer to use by default when `submitRequestGPT` is called. If one is not given CasualOS itself also has a built-in default AI model, but this is ab's own default.
@@ -220,6 +240,8 @@ The AI model name that the ab will prefer to use by default when `submitRequestG
 | ----- | ----------- |
 | Any String | The ai model name that ab will prefer to use by default in `submitRequestGPT`. |
 
+[↑ back to top](#top)
+
 ### `abRecordKey`
 
 The key for the public ab record. This should be a key to access the ab public record by the name of [abRecordName](#abrecordkey).
@@ -230,6 +252,8 @@ The key for the public ab record. This should be a key to access the ab public r
 | value | description |
 | ----- | ----------- |
 | Record Key | The record key for use to access the public ab record. Can be generated with for a given public record name using [os.getPublicRecordKey](https://docs.casualos.com/actions/os/records/#os.getPublicRecordKey). |
+
+[↑ back to top](#top)
 
 ### `abRecordName`
 
@@ -242,6 +266,8 @@ The name of the public ab record. If a key is needed to access this record use [
 | ----- | ----------- |
 | Any String | The record name for the public ab record. |
 
+[↑ back to top](#top)
+
 ### `allowChannels`
 
 Wether or not ab channels are allowed to be used.
@@ -251,6 +277,8 @@ Wether or not ab channels are allowed to be used.
 | `true` | Channels are allowed (default) |
 | `false` | Channels are **not** allowed. |
 
+[↑ back to top](#top)
+
 ### `builderSkillArray`
 
 An Array of ab skills to load at boot when running CasualOS in builder mode. Builder mode is enabled for CasualOS deployments that allow users to create experiences.
@@ -258,6 +286,8 @@ An Array of ab skills to load at boot when running CasualOS in builder mode. Bui
 | value | description |
 | ----- | ----------- |
 | Array of strings | Array of ab skill names. |
+
+[↑ back to top](#top)
 
 ### `casualCatalogEnv`
 
@@ -268,6 +298,8 @@ The environment to load files from in the casual catalog.
 | `prod` | Load casual catalog files from the production environment. |
 | `dev` | Load casual catalog files from the development environment. |
 
+[↑ back to top](#top)
+
 ### `casualCatalogURL`
 
 The base URL of the casual catalog.
@@ -275,6 +307,8 @@ The base URL of the casual catalog.
 | value | description |
 | ----- | ----------- |
 | Any public URL | Base URL of the casual catalog. |
+
+[↑ back to top](#top)
 
 ### `initialBoot`
 
@@ -285,6 +319,8 @@ Wether or not ab is to perform initial boot logic when the inst is loaded. This 
 | `true` | ab will perform initial boot logic. (default) |
 | `false` | ab will no longer perform initial boot logic. |
 
+[↑ back to top](#top)
+
 ### `playerSkillArray`
 
 An Array of ab skills to load at boot when running CasualOS in player mode. Player mode is enabled for CasualOS deployments that only allow users to use experiences.
@@ -292,6 +328,8 @@ An Array of ab skills to load at boot when running CasualOS in player mode. Play
 | value | description |
 | ----- | ----------- |
 | Array of strings | Array of ab skill names. |
+
+[↑ back to top](#top)
 
 ### `subscriptionsEnabled`
 
@@ -304,6 +342,8 @@ Wether or not subscriptions are enabled for the CasualOS environment that ab is 
 | ----- | ----------- |
 | `true` | Subscriptions are enabled in this CasualOS environment. |
 | `false` | Subscriptions are **not** enabled in this CasualOS environment.|
+
+[↑ back to top](#top)
 
 ### `toolbox_array`
 
@@ -342,6 +382,8 @@ Array of toolkits to make available in the ab catalog menu.
     }
 ]
 ```
+
+[↑ back to top](#top)
 
 # skills
 

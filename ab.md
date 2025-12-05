@@ -30,14 +30,14 @@ This document is intended to provide some context for the pieces that make up ab
     - [`abPreferredAIModel`](#abpreferredaimodel)
     - [`abRecordKey`](#abrecordkey)
     - [`abRecordName`](#abrecordname)
-    - [:construction: `allowChannels`](#construction-allowchannels)
-    - [:construction: `builderSkillArray`](#construction-builderskillarray)
-    - [:construction: `casualCatalogEnv`](#construction-casualcatalogenv)
-    - [:construction: `casualCatalogURL`](#construction-casualcatalogurl)
-    - [:construction: `initialBoot`](#construction-initialboot)
-    - [:construction: `playerSkillArray`](#construction-playerskillarray)
-    - [:construction: `subscriptionsEnabled`](#construction-subscriptionsenabled)
-    - [:construction: `toolbox_array`](#construction-toolbox_array)
+    - [`allowChannels`](#allowchannels)
+    - [`builderSkillArray`](#builderskillarray)
+    - [`casualCatalogEnv`](#casualcatalogenv)
+    - [`casualCatalogURL`](#casualcatalogurl)
+    - [`initialBoot`](#initialboot)
+    - [`playerSkillArray`](#playerskillarray)
+    - [`subscriptionsEnabled`](#subscriptionsenabled)
+    - [`toolbox_array`](#toolbox_array)
 - [skills](#skills)
   - [abShell](#abshell)
     - [:construction: artifact](#construction-artifact)
@@ -229,7 +229,7 @@ The key for the public ab record. This should be a key to access the ab public r
 
 | value | description |
 | ----- | ----------- |
-| Record Key | The record key for use to access the public ab record. |
+| Record Key | The record key for use to access the public ab record. Can be generated with for a given public record name using [os.getPublicRecordKey](https://docs.casualos.com/actions/os/records/#os.getPublicRecordKey). |
 
 ### `abRecordName`
 
@@ -242,47 +242,106 @@ The name of the public ab record. If a key is needed to access this record use [
 | ----- | ----------- |
 | Any String | The record name for the public ab record. |
 
-### :construction: `allowChannels`
+### `allowChannels`
 
-> [!WARNING]
-> This section is under construction
+Wether or not ab channels are allowed to be used.
 
-### :construction: `builderSkillArray`
+| value | description |
+| ----- | ----------- |
+| `true` | Channels are allowed (default) |
+| `false` | Channels are **not** allowed. |
 
-> [!WARNING]
-> This section is under construction
+### `builderSkillArray`
 
-### :construction: `casualCatalogEnv`
+An Array of ab skills to load at boot when running CasualOS in builder mode. Builder mode is enabled for CasualOS deployments that allow users to create experiences.
 
-> [!WARNING]
-> This section is under construction
+| value | description |
+| ----- | ----------- |
+| Array of strings | Array of ab skill names. |
 
-### :construction: `casualCatalogURL`
+### `casualCatalogEnv`
 
-> [!WARNING]
-> This section is under construction
+The environment to load files from in the casual catalog.
 
-### :construction: `initialBoot`
+| value | description |
+| ----- | ----------- |
+| `prod` | Load casual catalog files from the production environment. |
+| `dev` | Load casual catalog files from the development environment. |
 
-> [!WARNING]
-> This section is under construction
+### `casualCatalogURL`
 
-### :construction: `playerSkillArray`
+The base URL of the casual catalog.
 
-> [!WARNING]
-> This section is under construction
+| value | description |
+| ----- | ----------- |
+| Any public URL | Base URL of the casual catalog. |
 
-### :construction: `subscriptionsEnabled`
+### `initialBoot`
 
-> [!WARNING]
-> This section is under construction
+Wether or not ab is to perform initial boot logic when the inst is loaded. This always becomes masked with `false` after ab has performed its initial boot.
 
-### :construction: `toolbox_array`
+| value | description |
+| ----- | ----------- |
+| `true` | ab will perform initial boot logic. (default) |
+| `false` | ab will no longer perform initial boot logic. |
 
-> [!WARNING]
-> This section is under construction
+### `playerSkillArray`
 
-[↑ back to top](#top)
+An Array of ab skills to load at boot when running CasualOS in player mode. Player mode is enabled for CasualOS deployments that only allow users to use experiences.
+
+| value | description |
+| ----- | ----------- |
+| Array of strings | Array of ab skill names. |
+
+### `subscriptionsEnabled`
+
+Wether or not subscriptions are enabled for the CasualOS environment that ab is being loaded in.
+
+> [!IMPORTANT]
+> It is **not** recommended to change this once it has been setup. This is just reference for ab to show proper functionality depending on how the CasualOS environment has been configured and does not generally change.
+
+| value | description |
+| ----- | ----------- |
+| `true` | Subscriptions are enabled in this CasualOS environment. |
+| `false` | Subscriptions are **not** enabled in this CasualOS environment.|
+
+### `toolbox_array`
+
+Array of toolkits to make available in the ab catalog menu.
+
+| value | description |
+| ----- | ----------- |
+| Array of toolkit entries | List of toolkits to show in the ab catalog menu. |
+
+**Toolkit entry:**
+
+| field  | type | required | description |
+| ------ | --------- | --- | -------------------------------------------------- |
+| title  | `string` | No | Display-friendly name of the toolkit. Will use `name` if left undefined. |
+| name | `string` | :white_check_mark: Yes | The name of the toolkit file. |
+| studio | `false` or `string` | No | Wether the toolkit should be loaded from a specified studio. If left undefined or `false` will load from the casual catalog. |
+
+**Example:**
+
+```json
+🧬[
+    {
+        "title": "toolkit a",
+        "name": "toolkit_a",
+        "studio": false
+    },
+    {
+        "title": "toolkit b",
+        "name": "toolkit_b",
+        "studio": false
+    },
+    {
+        "title": "other tools",
+        "name": "the_other_tools",
+        "studio": "00000000-0000-0000-0000-000000000000"
+    }
+]
+```
 
 # skills
 

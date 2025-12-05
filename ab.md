@@ -28,8 +28,8 @@ This document is intended to provide some context for the pieces that make up ab
     - [`abGridSnapState`](#abgridsnapstate)
     - [`abListeningForFileUploads`](#ablisteningforfileuploads)
     - [`abPreferredAIModel`](#abpreferredaimodel)
-    - [:construction: `abRecordKey`](#construction-abrecordkey)
-    - [:construction: `abRecordName`](#construction-abrecordname)
+    - [`abRecordKey`](#abrecordkey)
+    - [`abRecordName`](#abrecordname)
     - [:construction: `allowChannels`](#construction-allowchannels)
     - [:construction: `builderSkillArray`](#construction-builderskillarray)
     - [:construction: `casualCatalogEnv`](#construction-casualcatalogenv)
@@ -220,15 +220,27 @@ The AI model name that the ab will prefer to use by default when `submitRequestG
 | ----- | ----------- |
 | Any String | The ai model name that ab will prefer to use by default in `submitRequestGPT`. |
 
-### :construction: `abRecordKey`
+### `abRecordKey`
 
-> [!WARNING]
-> This section is under construction
+The key for the public ab record. This should be a key to access the ab public record by the name of [abRecordName](#abrecordkey).
 
-### :construction: `abRecordName`
+> [!IMPORTANT]
+> It is **not** recommended to change this once it has been setup. Much of ab's file IO is dependent on this being static for the CasualOS environment.
 
-> [!WARNING]
-> This section is under construction
+| value | description |
+| ----- | ----------- |
+| Record Key | The record key for use to access the public ab record. |
+
+### `abRecordName`
+
+The name of the public ab record. If a key is needed to access this record use [abRecordKey](#abrecordkey).
+
+> [!IMPORTANT]
+> It is **not** recommended to change this once it has been setup. Much of ab's file IO is dependent on this being static for the CasualOS environment.
+
+| value | description |
+| ----- | ----------- |
+| Any String | The record name for the public ab record. |
 
 ### :construction: `allowChannels`
 

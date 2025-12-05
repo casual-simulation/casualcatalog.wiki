@@ -323,7 +323,7 @@ Array of toolkits to make available in the ab catalog menu.
 
 **Example:**
 
-```json
+```plaintext
 🧬[
     {
         "title": "toolkit a",

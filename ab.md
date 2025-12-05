@@ -44,6 +44,7 @@ This document is intended to provide some context for the pieces that make up ab
     - [:construction: create](#construction-create)
     - [:construction: grid](#construction-grid)
     - [:construction: input](#construction-input)
+      - [chat bar](#chat-bar)
       - [commands](#commands)
         - [add your own commands](#add-your-own-commands)
     - [:construction: search](#construction-search)
@@ -64,7 +65,7 @@ This document is intended to provide some context for the pieces that make up ab
 
 abCore acts as the core/root of ab. It's primary purpose is to initialize ab and contain the functionality for loading ab skills that extend the functionality of ab. abCore is also where the functionality of updating ab at runtime occurs.
 
-abCore can be accessed with the helper variable `ab` which is available to any scripts in CasualOS once the shouts `@onABInitialized`, `@onABAdded`, or the whisper `@onEggHatch` has occured.
+abCore can be accessed with the helper variable `ab` which is available to any scripts in CasualOS once the shouts `@onABInitialized`, `@onABAdded`, or the whisper `@onEggHatch` has occurred.
 
 > [!TIP]
 > `ab` is a direct reference to the abCore `learn` bot and is considered the top-level ab bot. You can reach most of the ab skills from here as well using the link tags store on the learn bot.
@@ -81,7 +82,7 @@ abCore can be accessed with the helper variable `ab` which is available to any s
 
 # abConfig
 
-abConfig is the configuration aux for ab. abConfig is seperate from abCore because abConfig is designed to be unique to each CasualOS environment. abConfig contains many tags that abCore and ab skills will read to setup functionality and behavior.
+abConfig is the configuration aux for ab. abConfig is separate from abCore because abConfig is designed to be unique to each CasualOS environment. abConfig contains many tags that abCore and ab skills will read to setup functionality and behavior.
 
 ## Tags
 
@@ -97,7 +98,7 @@ The dimension that ab was last manifested in.
 
 ### `abAllowChatBar`
 
-Wether or not the ab chat bar is allowed to be opened. The chat bar is typcially opened with the <kbd>`</kbd> key.
+Wether or not the ab chat bar is allowed to be opened. The chat bar is typically opened with the <kbd>`</kbd> key.
 
 | value | description |
 | ----- | ----------- |
@@ -127,7 +128,7 @@ The color that the manifested ab bot is.
 
 | value | description |
 | ----- | ----------- |
-| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
+| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexadecimal format (3 or 6 digit) or web color name |
 
 [↑ back to top](#top)
 
@@ -141,7 +142,7 @@ The color of the stroke that the manifested ab bot is.
 
 | value | description |
 | ----- | ----------- |
-| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
+| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexadecimal format (3 or 6 digit) or web color name |
 
 [↑ back to top](#top)
 
@@ -155,7 +156,7 @@ The color of the blueprint portal.
 
 | value | description |
 | ----- | ----------- |
-| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexidecimal format (3 or 6 digit) or web color name |
+| Any Color (RGB, Hex, Web color) | Any color that is in RGB format, Hexadecimal format (3 or 6 digit) or web color name |
 
 [↑ back to top](#top)
 
@@ -414,12 +415,20 @@ Skills are the components that ab loads to extend its capabilities.
 
 ### :construction: input
 
-> [!WARNING]
-> This section is under construction
+The input bot is where abShell houses its commands and chat bar functionality.
+
+#### chat bar
+
+The ab chat bar can be opened with either the <kbd>\`</kbd> key or by using the finger tap code <kbd>3</kbd><kbd>3</kbd><kbd>4</kbd><kbd>2</kbd> on a mobile device.  
+The chat bar can be closed by pressing the <kbd>esc</kbd> key, click/tapping on an empty grid space.
+
+The ab chat bar is primarily used for entering ab commands, but is internally just using [os.showChat](https://docs.casualos.com/actions/os/input/#showChat-options) and [os.hideChat](https://docs.casualos.com/actions/os/input/#showChat-options).
+
+You can programmatically open/close the ab chat bar with `@abChatBarOpen` and `@abChatBarClose` respectively.
 
 #### commands
 
-AB Commands are built are terminal style commands that can be entered into the ab chat bar (<kbd>`</kbd> key).
+AB Commands are built are terminal style commands that can be entered into the ab chat bar (<kbd>\`</kbd> key).
 
 > [!TIP]
 > `.help` in the ab chat bar shows a full list of available commands.
@@ -438,6 +447,7 @@ const abCommandsManager: ABCommandsManager = that;
 
 3. Add your own commands like so:
 
+<!--- cSpell:disable (contains lorem ipsum text) --->
 ```typescript
 const abCommandsManager: ABCommandsManager = that;
 
